@@ -64,5 +64,142 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Captain is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
-- https://captain.dev
+Captain provides high‑accuracy, AI‑powered file search infrastructure. It indexes a company’s own files from sources such as S3, SharePoint, Google Drive, and other cloud storage, keeping the index in sync as files change. Users can query the indexed content via a search API built for multimodal content at petabyte scale, with free queries and a pricing model that starts at $0 per month.
+
+**Areas:** Company · AI · File-Search · Cloud-Storage · Multimodal
+
+## Captain on APIs.io
+
+Everything profiled for Captain is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/captain/](https://apis.io/providers/captain/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Captain API](https://apis.io/apis/captain/captain-api-2/) — Captain provides a File Search API for unstructured data, with endpoints for collections, indexing, querying, sync, and document inspection.
+- [Captain API](https://apis.io/apis/captain/captain-api/) — Captain API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-13); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Captain Webhooks](https://apis.io/asyncapis/captain/captain-webhooks/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [GetV2JobsJobidResponse](https://apis.io/schemas/captain/captain-get-v2-jobs-jobid-response/)
+- [PostV2CollectionsCollectionnameQueryRequest](https://apis.io/schemas/captain/captain-post-v2-collections-collectionname-query-request/)
+- [PostV2CollectionsCollectionnameQueryResponse](https://apis.io/schemas/captain/captain-post-v2-collections-collectionname-query-response/)
+- [PostV3CollectionsCollectionnameQueryRequest](https://apis.io/schemas/captain/captain-post-v3-collections-collectionname-query-request/)
+- [PostV3CollectionsCollectionnameQueryResponse](https://apis.io/schemas/captain/captain-post-v3-collections-collectionname-query-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Captain Context](https://apis.io/jsonld/captain/captain-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Captain API Rules](https://apis.io/rules/captain/captain-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Captain Authentication](https://apis.io/security/captain/captain-authentication/)
+- [Captain Domain Security](https://apis.io/security/captain/captain-domain-security/)
+- [Captain Trust Center](https://apis.io/security/captain/captain-trust-center/)
+- [Captain Vulnerability Disclosure](https://apis.io/security/captain/captain-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Captain Plans Pricing](https://apis.io/plans/captain/captain-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://captain.dev)
+- [Documentation](https://docs.captain.dev/)
+- [Getting started](https://docs.captain.dev/guides/quickstart)
+- [API reference](https://docs.captain.dev/reference/v3/query)
+- [Pricing](https://www.captain.dev/pricing)
+- [Sign up](https://www.captain.dev/signup)
+- [Changelog](https://docs.captain.dev/changelog)
+- [Blog](https://www.captain.dev/blog)
+- [Compliance](https://trust.captain.dev/)
+- [Terms of service](https://www.captain.dev/terms-of-use)
+- [Privacy policy](https://www.captain.dev/privacy-policy)
+- [GitHub](https://github.com/runcaptain)
+- [Status](https://status.captain.dev/)
+
+## API Evangelist rating
+
+**Kin Score 63.3** — strong · rubric 0.35.0 · scored 2026-12-13
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 64.4 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.0 |
+| Developer ergonomics | 41.9 |
+| Access clarity | 64.3 |
+
+**Agent readiness 38.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+
+**Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/captain/](https://apis.io/providers/captain/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Captain: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/captain/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
